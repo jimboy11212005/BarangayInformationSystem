@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/NEC/Documents/NetBeansProjects/BarangayInformationSystem/src/MODEL/Resident.java</file>
+            <file>file:/C:/Users/NEC/Documents/NetBeansProjects/BarangayInformationSystem/src/MODEL/Household.java</file>
+            <file>file:/C:/Users/NEC/Documents/NetBeansProjects/BarangayInformationSystem/src/MODEL/BarangayStaff.java</file>
+            <file>file:/C:/Users/NEC/Documents/NetBeansProjects/BarangayInformationSystem/src/SERVICE/ResidentService.java</file>
+            <file>file:/C:/Users/NEC/Documents/NetBeansProjects/BarangayInformationSystem/src/SERVICE/HouseholdService.java</file>
+            <file>file:/C:/Users/NEC/Documents/NetBeansProjects/BarangayInformationSystem/src/SERVICE/ReportService.java</file>
+            <file>file:/C:/Users/NEC/Documents/NetBeansProjects/BarangayInformationSystem/src/Util/FileManager.java</file>
+            <file>file:/C:/Users/NEC/Documents/NetBeansProjects/BarangayInformationSystem/src/SERVICE/BarangayStaffService.java</file>
+        </group>
+    </open-files>
+</project-private>
